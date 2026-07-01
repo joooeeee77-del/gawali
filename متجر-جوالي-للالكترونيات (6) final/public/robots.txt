@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jowali-store.com/sitemap.xml
